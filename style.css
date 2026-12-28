@@ -1,0 +1,20 @@
+:root{--bg:#eef2f7;--card:#fff;--ink:#17233b;--mut:#5c6880;--line:#d5ddea;--acc:#1f5eff;--sun:#f2a900;--ok:#12866a;--bad:#c2364a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1728;--card:#18233a;--ink:#e8eefb;--mut:#9ba8c2;--line:#2c3a57;--acc:#7aa0ff;--ok:#4fc7a5;--bad:#ff7d8d;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1728;--card:#18233a;--ink:#e8eefb;--mut:#9ba8c2;--line:#2c3a57;--acc:#7aa0ff;--ok:#4fc7a5;--bad:#ff7d8d;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Figtree,system-ui,sans-serif}
+main{max-width:920px;margin:auto;padding:16px}
+h1,h2,.big{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15}h1{margin:8px 0;font-size:30px}h2{font-size:19px;margin:28px 0 8px}
+nav{display:flex;gap:4px;overflow-x:auto;border-bottom:2px solid var(--line)}
+nav a{padding:8px 12px;color:var(--mut);text-decoration:none;font-weight:600;white-space:nowrap}
+nav a.on{color:var(--ink);box-shadow:0 3px 0 var(--sun)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 14px}
+.row{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}.row:last-child{border:0}.row>div:first-child{flex:1;min-width:160px}
+small,.mut{color:var(--mut)}.big{font-size:44px;font-weight:800;margin:4px 0}
+button,input,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+button{cursor:pointer;font-weight:600}.pri{background:var(--acc);border-color:var(--acc);color:var(--card)}
+:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
+form{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0;align-items:end}label{display:flex;flex-direction:column;font-size:13px;color:var(--mut);flex:1 1 140px}
+.bar{display:flex;height:14px;background:var(--line);border-radius:7px;overflow:hidden;width:100%}
+.d{width:30px;height:30px;padding:0;font-size:12px}.d.on{background:var(--ok);color:var(--card);border-color:var(--ok)}
+.neg{color:var(--bad)}svg{width:100%;height:auto}
